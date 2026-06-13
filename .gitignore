@@ -1,0 +1,53 @@
+# ==========================================
+# DSIE CODEX JUNGLE - SOVEREIGN IP PERIMETER
+# ==========================================
+
+# Python runtime
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment
+.env
+new-api.env
+!.env.example
+
+# Proprietary agent intelligence (IP)
+agents/prompts.py
+agents/chain.py
+setup_collections.py
+/agents/prompts/**/*.txt
+/agents/prompts/**/*.md
+/agents/prompts/**/*.json
+/agents/system_instructions/
+/memory_bank/
+/sops/internal/
+
+# Database state
+pb_data/
+*.sqlite
+*.db
+
+# Observability data
+langfuse_data/
+
+# Client data (absolute zero trust)
+clients/
+cognition/traces/
+cognition/sops/
+/client_uploads/
+/temp_rfqs/
+/transcripts/
+
+# Networking secrets
+/tailscale/
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
